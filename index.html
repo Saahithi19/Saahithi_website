@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saahithi B</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {margin:0; padding:0; box-sizing:border-box; font-family:'Poppins',sans-serif;}
+
+body {
+  background: linear-gradient(135deg,#ffe4ec,#fff6f9);
+  color:#333;
+}
+
+/* NAV */
+nav {
+  display:flex;
+  justify-content:space-between;
+  padding:20px 10%;
+  position:sticky;
+  top:0;
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(10px);
+}
+nav h2 {color:#ff4d88;}
+nav a {margin-left:20px; text-decoration:none; color:#444;}
+nav a:hover {color:#ff4d88;}
+
+/* HERO */
+.hero {
+  text-align:center;
+  padding:100px 20px;
+}
+.hero h1 {font-size:42px;}
+.hero span {
+  background: linear-gradient(90deg,#ff4d88,#ff85a2);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+.typing {color:#ff4d88;}
+
+/* BUTTON */
+.btn {
+  margin-top:15px;
+  display:inline-block;
+  padding:10px 20px;
+  border-radius:25px;
+  background:#ff4d88;
+  color:white;
+  text-decoration:none;
+  transition:0.3s;
+}
+.btn:hover {
+  transform:scale(1.05);
+}
+
+/* SECTIONS */
+section {
+  padding:60px 10%;
+  text-align:center;
+}
+h2 {color:#ff4d88; margin-bottom:20px;}
+
+/* CARDS */
+.card {
+  background:white;
+  padding:20px;
+  border-radius:15px;
+  cursor:pointer;
+  transition:0.3s;
+}
+.card:hover {
+  transform:translateY(-5px);
+  box-shadow:0 10px 30px rgba(255,77,136,0.2);
+}
+
+/* GRID */
+.grid {
+  display:grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+/* SKILLS */
+.skill {text-align:left; margin-bottom:15px;}
+.skill-bar {
+  height:8px;
+  background:#ffd6e5;
+  border-radius:5px;
+}
+.skill-fill {
+  height:100%;
+  background:#ff4d88;
+  width:0;
+  transition:1.5s;
+}
+
+/* MODAL */
+.modal {
+  display:none;
+  position:fixed;
+  z-index:9999;
+  left:0;
+  top:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.5);
+}
+
+.modal-content {
+  background:white;
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  padding:25px;
+  width:90%;
+  max-width:600px;
+  border-radius:15px;
+}
+
+.close {
+  float:right;
+  font-size:24px;
+  cursor:pointer;
+}
+
+/* FOOTER */
+footer {
+  text-align:center;
+  padding:20px;
+  color:#777;
+}
+</style>
+
+</head>
+
+<body>
+
+<nav>
+  <h2>Saahithi</h2>
+  <div>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <h1>Hi, I'm <span>Saahithi B</span></h1>
+  <h2 class="typing"></h2>
+  <p>Building scalable software & automation solutions</p>
+  <a href="resume.pdf" class="btn" target="_blank">Download Resume</a>
+</div>
+
+<section id="about">
+  <h2>About Me</h2>
+  <div class="card">
+    <p>
+      Computer Science undergraduate with strong foundations in software development,
+      automation, and database systems. Passionate about building efficient solutions.
+    </p>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+
+    <div class="card" onclick="openModal('p1')">
+      <h3>Internship Progress Portal</h3>
+      <p>Python, Flask, SQL</p>
+    </div>
+
+    <div class="card" onclick="openModal('p2')">
+      <h3>Gamified Learning Platform</h3>
+      <p>React, Next.js</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Programming</h3>
+      <p>Python, Java, C, C++</p>
+    </div>
+
+    <div class="card">
+      <h3>Web Development</h3>
+      <p>HTML, CSS, React, Next.js</p>
+    </div>
+
+    <div class="card">
+      <h3>Database</h3>
+      <p>SQL, RDBMS Concepts</p>
+    </div>
+
+    <div class="card">
+      <h3>Tools</h3>
+      <p>Automation Anywhere A360, Git, VS Code</p>
+    </div>
+
+    <div class="card">
+      <h3>Core Concepts</h3>
+      <p>Data Structures, OOPS, SDLC</p>
+    </div>
+
+    <div class="card">
+      <h3>Soft Skills</h3>
+      <p>Analytical Thinking, Problem Solving, Communication, Team Collaboration</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="card">
+    <p>Email: saahithib856@gmail.com</p>
+    <p>Phone: +91 8056174259</p>
+
+    <a href="https://github.com/Saahithi19" target="_blank" class="btn">GitHub</a>
+    <a href="https://www.linkedin.com/in/saahithi-b-9a7a022b0" target="_blank" class="btn">LinkedIn</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Saahithi B</p>
+</footer>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <div id="modal-body"></div>
+  </div>
+</div>
+
+<script>
+// typing animation
+const roles = ["Developer","Automation Enthusiast","Problem Solver"];
+let i=0,j=0,current="",del=false;
+
+function type(){
+  current=roles[i];
+  if(!del){
+    document.querySelector(".typing").textContent=current.substring(0,j++);
+    if(j>current.length){del=true;setTimeout(type,1000);return;}
+  } else {
+    document.querySelector(".typing").textContent=current.substring(0,j--);
+    if(j==0){del=false;i=(i+1)%roles.length;}
+  }
+  setTimeout(type,100);
+}
+type();
+
+// modal content
+function openModal(id){
+  const data={
+
+    p1:`<h2>Internship Progress Management Portal</h2>
+    <p><b>Tech Stack:</b> Python, Flask, SQL</p>
+    <ul>
+      <li>Developed a web-based portal to track internship tasks, progress metrics, and reporting information</li>
+      <li>Designed relational database schema for structured storage and efficient data retrieval</li>
+      <li>Implemented dashboards to monitor task progress and performance indicators</li>
+    </ul>
+    <a href="https://github.com/Saahithi19" target="_blank" class="btn">View Code</a>`,
+
+    p2:`<h2>Gamified Learning Platform</h2>
+    <p><b>Tech Stack:</b> React, Next.js</p>
+    <ul>
+      <li>Developed interactive interface components to enhance user engagement</li>
+      <li>Integrated APIs to enable seamless communication between frontend and backend services</li>
+    </ul>
+    <a href="https://github.com/Saahithi19" target="_blank" class="btn">View Code</a>`
+  };
+
+  document.getElementById("modal-body").innerHTML = data[id];
+  document.getElementById("modal").style.display = "block";
+}
+
+function closeModal(){
+  document.getElementById("modal").style.display = "none";
+}
+
+// skill animation
+window.onload = () => {
+  document.querySelectorAll(".skill-fill").forEach(el => {
+    el.style.width = el.style.width;
+  });
+};
+</script>
+
+</body>
+</html>
